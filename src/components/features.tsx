@@ -81,7 +81,7 @@ export const Features = () => {
       <div className="container mx-auto px-3 md:px-10">
         <div className="px-5 py-32">
           <p className="font-circular-web text-lg text-blue-50">
-            Into the Metagame Layer
+            Into the Intelligence Layer
           </p>
 
           <p className="font-circular-web max-w-md text-lg text-blue-50 opacity-50">
@@ -99,7 +99,7 @@ export const Features = () => {
                 radia<b>n</b>t
               </>
             }
-            description="A cross-platform metagame app, turning your activities across Web2 and Web3 games into a rewarding adventure."
+            description="A unified intelligence layer connecting AI, compute, and next-generation digital systems."
           />
         </BentoTilt>
 
@@ -115,7 +115,7 @@ export const Features = () => {
                   zig<b>m</b>a
                 </>
               }
-              description="An anime and gaming-inspired NFT collection - the IP primed for expansion."
+              description="Advanced digital systems designed to scale from intelligent devices to complex infrastructure."
             />
           </BentoTilt>
 
@@ -139,7 +139,7 @@ export const Features = () => {
                   az<b>u</b>l
                 </>
               }
-              description="A cross-world AI Agent - elevating your gameplay to be more fun and productive."
+              description="AI-driven experiences that transform how people interact with complex technology."
             />
           </BentoTilt>
 

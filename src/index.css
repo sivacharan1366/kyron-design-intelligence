@@ -22,7 +22,7 @@ body {
   --color-yellow-100: #8e983f;
   --color-yellow-300: #edff66;
 
-  --font-zentry: "zentry", "sans-serif";
+  --font-kyron: "kyron", "sans-serif";
   --font-general: "general", "sans-serif";
   --font-circular-web: "circular-web", "sans-serif";
   --font-robert-medium: "robert-medium", "sans-serif";
@@ -51,8 +51,8 @@ body {
   }
 
   @font-face {
-    font-family: "zentry";
-    src: url("/fonts/zentry-regular.woff2") format("woff2");
+    font-family: "kyron";
+    src: url("/fonts/kyron-regular.woff2") format("woff2");
   }
 
   input::placeholder,
@@ -87,12 +87,12 @@ body {
   }
 
   .special-font b {
-    font-family: "Zentry";
+    font-family: "kyron";
     font-feature-settings: "ss01" on;
   }
 
   .hero-heading {
-    @apply font-zentry text-5xl font-black uppercase sm:right-10 sm:text-7xl md:text-9xl lg:text-[12rem];
+    @apply font-kyron text-5xl font-black uppercase sm:right-10 sm:text-7xl md:text-9xl lg:text-[12rem];
   }
 
   .about-subtext {
@@ -108,7 +108,7 @@ body {
   }
 
   .animated-word {
-    @apply font-zentry font-black opacity-0;
+    @apply font-kyron font-black opacity-0;
     transform: translate3d(10px, 51px, -60px) rotateY(60deg) rotateX(-40deg);
     transform-origin: 50% 50% -150px !important;
     will-change: opacity, transform;
@@ -123,7 +123,7 @@ body {
   }
 
   .bento-title {
-    @apply font-zentry text-4xl font-black uppercase md:text-6xl;
+    @apply font-kyron text-4xl font-black uppercase md:text-6xl;
   }
 
   .story-img-container {

@@ -2,15 +2,15 @@ import { FaDiscord, FaTwitch, FaYoutube } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
 export const NAV_ITEMS = [
-  { label: "TRAILER", href: "#hero" },
-  { label: "About", href: "#about" },
-  { label: "Nexus", href: "#nexus" },
-  { label: "Story", href: "#story" },
-  { label: "Contact", href: "#contact" },
+  { label: "EXPERIENCE", href: "#hero" },
+  { label: "ABOUT", href: "#about" },
+  { label: "SYSTEMS", href: "#nexus" },
+  { label: "STORY", href: "#story" },
+  { label: "CONTACT", href: "#contact" },
 ] as const;
 
 export const LINKS = {
-  sourceCode: "https://github.com/sanidhyy/game-website",
+  sourceCode: "https://github.com/",
 } as const;
 
 export const SOCIAL_LINKS = [

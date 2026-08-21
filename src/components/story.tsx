@@ -81,7 +81,7 @@ export const Story = () => {
         <div className="-mt-80 flex w-full justify-center md:me-44 md:-mt-64 md:justify-end">
           <div className="flex h-full w-fit flex-col items-center md:items-start">
             <p className="font-circular-web mt-3 max-w-sm text-center text-violet-50 md:text-start">
-              Where realms converge, lies Zentry the boundless pillar. Discover
+              Where intelligence converges, KYRON becomes the bridge between ideas, systems, and the technologies shaping tomorrow.
               its secrets and shape your fate amidst infinite opportunities.
             </p>
 
